@@ -10,7 +10,7 @@ I work end to end: APIs, interfaces, databases, network infrastructure and payme
 </p>
 
 <p align="center">
-<a href="https://portfolio-git-master-deltechs01s-projects.vercel.app/">Portfolio</a>&ensp;&middot;&ensp;<a href="mailto:bleamalika@gmail.com">Email</a>&ensp;&middot;&ensp;<a href="https://byte-chronicles.blogspot.com/">Blog</a>&ensp;&middot;&ensp;<a href="https://drive.google.com/file/d/1-Xy-Beq91Y-XWg7vazDd-H2gl-eWspYZ/view">Resume</a>
+<a href="https://portfolio-one-henna-35.vercel.app/">Portfolio</a>&ensp;&middot;&ensp;<a href="mailto:bleamalika@gmail.com">Email</a>&ensp;&middot;&ensp;<a href="https://byte-chronicles.blogspot.com/">Blog</a>&ensp;&middot;&ensp;<a href="https://drive.google.com/file/d/1-Xy-Beq91Y-XWg7vazDd-H2gl-eWspYZ/view">Resume</a>
 </p>
 
 ---
